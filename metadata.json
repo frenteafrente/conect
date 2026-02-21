@@ -1,0 +1,8 @@
+{
+  "name": "Cobrança Smart",
+  "description": "Um sistema completo e elegante para gestão de cobranças, clientes, renegociações e automação de mensagens via WhatsApp.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
